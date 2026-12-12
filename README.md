@@ -1,7 +1,7 @@
 # AICT Lab 8 - Git and GitHub
 
 Student: Your Name
-Section: BSAI FALL 2026
+Bio from A
 
 ## About
 
