@@ -1,7 +1,0 @@
-# Files and folders Git must NOT track
-*.log
-*.tmp
-node_modules/
-.env
-.vscode/
-Thumbs.db'
