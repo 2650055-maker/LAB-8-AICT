@@ -1,7 +1,7 @@
 # AICT Lab 8 - Git and GitHub
 
 Student: Your Name
-Bio from A
+Bio from B
 
 ## About
 
