@@ -1,14 +1,1 @@
-# AICT Lab 8 - Git and GitHub
-
-Student: Your Name
-Bio from A.
-
-## About
-
-This repository contains my practice work for the AICT lab on
-version control with Git and GitHub.
-
-My name is AYESHA
-
-2650055
-
+Bio from A and B - Conflict Resolved
